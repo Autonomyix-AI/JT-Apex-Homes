@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Coming Soon — JT Apex Homes</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Inter:wght@300;400;500;600&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body
+    style="background: var(--black); min-height: 100vh; display: flex; align-items: center; justify-content: center; position: relative; overflow: hidden;">
+
+    <!-- Background Gradient Tints -->
+    <div
+        style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; background: radial-gradient(circle at 10% 20%, rgba(0, 174, 179, 0.1) 0%, transparent 40%), radial-gradient(circle at 90% 80%, rgba(212, 175, 55, 0.05) 0%, transparent 40%); z-index: 0;">
+    </div>
+
+    <div class="container animate-in" style="z-index: 1; text-align: center; max-width: 600px;">
+        <a href="index.html" style="display: inline-block; margin-bottom: 40px;">
+            <img src="images/logo.png" alt="JT Apex Homes"
+                style="height: 60px; filter: drop-shadow(0 0 20px rgba(0, 174, 179, 0.3));">
+        </a>
+
+        <h1
+            style="font-family: var(--font-heading); font-size: 3.5rem; color: var(--white); margin-bottom: 24px; line-height: 1.1;">
+            Details <span style="color: var(--teal);">Coming Soon</span>
+        </h1>
+
+        <p style="color: var(--gray); font-size: 1.1rem; line-height: 1.8; margin-bottom: 48px;">
+            We are currently finalizing the exclusive details and media for this property. Stay tuned for a full
+            immersive walkthrough and high-definition gallery.
+        </p>
+
+        <div style="display: flex; gap: 20px; justify-content: center; flex-wrap: wrap;">
+            <a href="properties.html" class="btn btn-primary">Back to Listings</a>
+            <a href="contact.html" class="btn btn-outline">Notify Me</a>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            document.querySelector('.animate-in').style.opacity = '1';
+            document.querySelector('.animate-in').style.transform = 'translateY(0)';
+        });
+    </script>
+</body>
+
+</html>
